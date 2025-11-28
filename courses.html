@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Courses - Alterera Academy</title>
+    <meta name="description"
+        content="Explore our comprehensive tech courses including Frontend Development, Java Fullstack, Data Analytics, and more.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <!DOCTYPE html>
+    <html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Courses - Alterera Academy</title>
+        <meta name="description"
+            content="Explore our comprehensive tech courses including Frontend Development, Java Fullstack, Data Analytics, and more.">
+        <link rel="stylesheet" href="style.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+            rel="stylesheet">
+    </head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="logo.png" alt="Alterera Academy Logo" class="logo-img">
+                <span class="logo-text">Alterera Academy</span>
+            </a>
+            <div class="nav-links" id="navLinks">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="courses.html" class="nav-link active">Courses</a>
+                <a href="index.html#features" class="nav-link">Features</a>
+                <a href="index.html#testimonials" class="nav-link">Testimonials</a>
+                <a href="index.html#pricing" class="nav-link">Pricing</a>
+                <button class="btn-nav-login" onclick="openLoginModal()">Login</button>
+                <button class="btn-nav-signup" onclick="openSignupModal()">Sign Up</button>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Courses Hero -->
+    <section class="courses-hero">
+        <div class="container">
+            <div class="courses-hero-content">
+                <h1 class="courses-hero-title">Explore Our <span class="gradient-text">Courses</span></h1>
+                <p class="courses-hero-description">Choose from our carefully curated programs designed to make you
+                    industry-ready</p>
+                <div class="course-filters">
+                    <button class="filter-btn active" data-filter="all">All Courses</button>
+                    <button class="filter-btn" data-filter="development">Development</button>
+                    <button class="filter-btn" data-filter="data">Data Science</button>
+                    <button class="filter-btn" data-filter="cloud">Cloud & DevOps</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses Grid -->
+    <section class="courses-section">
+        <div class="container">
+            <div class="courses-container">
+                <!-- Frontend Development Course -->
+                <div class="course-card" data-category="development">
+                    <div class="course-image">
+                        <img src="course-frontend.png" alt="Frontend Development">
+                        <div class="course-badge">Best Seller</div>
+                    </div>
+                    <div class="course-content">
+                        <div class="course-meta">
+                            <span class="course-category">🎨 Development</span>
+                            <span class="course-level">Beginner</span>
+                        </div>
+                        <h3 class="course-title">Frontend Development Masterclass</h3>
+                        <p class="course-description">Master HTML, CSS, JavaScript, React, and modern frontend
+                            frameworks. Build responsive, interactive web applications from scratch.</p>
+
+                        <div class="course-highlights">
+                            <div class="highlight-item">
+                                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                    <path
+                                        d="M10 2L12.5 7.5L18 8.5L14 12.5L15 18L10 15.5L5 18L6 12.5L2 8.5L7.5 7.5L10 2Z"
+                                        stroke="currentColor" stroke-width="1.5" fill="currentColor" />
+                                </svg>
+                                <span>40+ Projects</span>
+                            </div>
+                            <div class="highlight-item">
+                                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                    <circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="1.5" />
+                                    <path d="M10 6V10L13 13" stroke="currentColor" stroke-width="1.5"
+                                        stroke-linecap="round" />
+                                </svg>
+                                <span>6 Months</span>
+                            </div>
+                        </div>
+
+                        <div class="course-stats">
+                            <div class="stat">
+                                <span class="stat-value">4.9</span>
+                                <span class="stat-label">⭐ Rating</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-value">850+</span>
+                                <span class="stat-label">👥 Students</span>
+                            </div>
+                        </div>
+
+                        <div class="course-footer">
+                            <div class="course-price">
+                                <span class="price-current">₹24,999</span>
+                                <span class="price-original">₹39,999</span>
+                            </div>
+                            <a href="signup.html" class="course-enroll-btn">Enroll Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Java Fullstack Course -->
+                <div class="course-card" data-category="development">
+                    <div class="course-image">
+                        <img src="course-java.png" alt="Java Fullstack">
+                        <div class="course-badge popular">Popular</div>
+                    </div>
+                    <div class="course-content">
+                        <div class="course-meta">
+                            <span class="course-category">☕ Full Stack</span>
+                            <span class="course-level">Intermediate</span>
+                        </div>
+                        <h3 class="course-title">Java Fullstack Development</h3>
+                        <p class="course-description">Complete Java ecosystem from core Java to Spring Boot,
+                            microservices, and cloud deployment. Build enterprise-grade applications.</p>
+
+                        <div class="course-highlights">
+                            <div class="highlight-item">
+                                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                    <path
+                                        d="M10 2L12.5 7.5L18 8.5L14 12.5L15 18L10 15.5L5 18L6 12.5L2 8.5L7.5 7.5L10 2Z"
+                                        stroke="currentColor" stroke-width="1.5" fill="currentColor" />
+                                </svg>
+                                <span>50+ Projects</span>
+                            </div>
+                            <div class="highlight-item">
+                                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                    <circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="1.5" />
+                                    <path d="M10 6V10L13 13" stroke="currentColor" stroke-width="1.5"
+                                        stroke-linecap="round" />
+                                </svg>
+                                <span>8 Months</span>
+                            </div>
+                        </div>
+
+                        <div class="course-stats">
+                            <div class="stat">
+                                <span class="stat-value">4.8</span>
+                                <span class="stat-label">⭐ Rating</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-value">920+</span>
+                                <span class="stat-label">👥 Students</span>
+                            </div>
+                        </div>
+
+                        <div class="course-footer">
+                            <div class="course-price">
+                                <span class="price-current">₹29,999</span>
+                                <span class="price-original">₹49,999</span>
+                            </div>
+                            <a href="signup.html" class="course-enroll-btn">Enroll Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Data Analytics Course -->
+                <div class="course-card" data-category="data">
+                    <div class="course-image">
+                        <img src="course-data.png" alt="Data Analytics">
+                        <div class="course-badge trending">Trending</div>
+                    </div>
+                    <div class="course-content">
+                        <div class="course-meta">
+                            <span class="course-category">📊 Data Science</span>
+                            <span class="course-level">Beginner</span>
+                        </div>
+                        <h3 class="course-title">Data Analytics & Visualization</h3>
+                        <p class="course-description">Learn Python, SQL, data visualization with Tableau/Power BI, and
+                            statistical analysis. Transform data into actionable insights.</p>
+
+                        <div class="course-highlights">
+                            <div class="highlight-item">
+                                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                    <path
+                                        d="M10 2L12.5 7.5L18 8.5L14 12.5L15 18L10 15.5L5 18L6 12.5L2 8.5L7.5 7.5L10 2Z"
+                                        stroke="currentColor" stroke-width="1.5" fill="currentColor" />
+                                </svg>
+                                <span>35+ Projects</span>
+                            </div>
+                            <div class="highlight-item">
+                                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                    <circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="1.5" />
+                                    <path d="M10 6V10L13 13" stroke="currentColor" stroke-width="1.5"
+                                        stroke-linecap="round" />
+                                </svg>
+                                <span>5 Months</span>
+                            </div>
+                        </div>
+
+                        <div class="course-stats">
+                            <div class="stat">
+                                <span class="stat-value">4.9</span>
+                                <span class="stat-label">⭐ Rating</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-value">750+</span>
+                                <span class="stat-label">👥 Students</span>
+                            </div>
+                        </div>
+
+                        <div class="course-footer">
+                            <div class="course-price">
+                                <span class="price-current">₹22,999</span>
+                                <span class="price-original">₹35,999</span>
+                            </div>
+                            <a href="signup.html" class="course-enroll-btn">Enroll Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Python Development Course -->
+                <div class="course-card" data-category="development">
+                    <div class="course-image">
+                        <img src="course-python.png" alt="Python Development">
+                    </div>
+                    <div class="course-content">
+                        <div class="course-meta">
+                            <span class="course-category">🐍 Development</span>
+                            <span class="course-level">Beginner</span>
+                        </div>
+                        <h3 class="course-title">Python Full Stack Development</h3>
+                        <p class="course-description">Master Python programming with Django/Flask frameworks. Build web
+                            applications, REST APIs, and automation scripts.</p>
+
+                        <div class="course-highlights">
+                            <div class="highlight-item">
+                                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                    <path
+                                        d="M10 2L12.5 7.5L18 8.5L14 12.5L15 18L10 15.5L5 18L6 12.5L2 8.5L7.5 7.5L10 2Z"
+                                        stroke="currentColor" stroke-width="1.5" fill="currentColor" />
+                                </svg>
+                                <span>45+ Projects</span>
+                            </div>
+                            <div class="highlight-item">
+                                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                    <circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="1.5" />
+                                    <path d="M10 6V10L13 13" stroke="currentColor" stroke-width="1.5"
+                                        stroke-linecap="round" />
+                                </svg>
+                                <span>6 Months</span>
+                            </div>
+                        </div>
+
+                        <div class="course-stats">
+                            <div class="stat">
+                                <span class="stat-value">4.8</span>
+                                <span class="stat-label">⭐ Rating</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-value">680+</span>
+                                <span class="stat-label">👥 Students</span>
+                            </div>
+                        </div>
+
+                        <div class="course-footer">
+                            <div class="course-price">
+                                <span class="price-current">₹24,999</span>
+                                <span class="price-original">₹38,999</span>
+                            </div>
+                            <a href="signup.html" class="course-enroll-btn">Enroll Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- AWS Cloud Course -->
+                <div class="course-card" data-category="cloud">
+                    <div class="course-image">
+                        <img src="course-aws.png" alt="AWS Cloud">
+                    </div>
+                    <div class="course-content">
+                        <div class="course-meta">
+                            <span class="course-category">☁️ Cloud & DevOps</span>
+                            <span class="course-level">Advanced</span>
+                        </div>
+                        <h3 class="course-title">AWS Cloud & DevOps Mastery</h3>
+                        <p class="course-description">Master AWS services, cloud architecture, CI/CD pipelines, Docker,
+                            Kubernetes, and infrastructure as code with Terraform.</p>
+
+                        <div class="course-highlights">
+                            <div class="highlight-item">
+                                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                    <path
+                                        d="M10 2L12.5 7.5L18 8.5L14 12.5L15 18L10 15.5L5 18L6 12.5L2 8.5L7.5 7.5L10 2Z"
+                                        stroke="currentColor" stroke-width="1.5" fill="currentColor" />
+                                </svg>
+                                <span>30+ Projects</span>
+                            </div>
+                            <div class="highlight-item">
+                                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                    <circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="1.5" />
+                                    <path d="M10 6V10L13 13" stroke="currentColor" stroke-width="1.5"
+                                        stroke-linecap="round" />
+                                </svg>
+                                <span>4 Months</span>
+                            </div>
+                        </div>
+
+                        <div class="course-stats">
+                            <div class="stat">
+                                <span class="stat-value">4.9</span>
+                                <span class="stat-label">⭐ Rating</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-value">520+</span>
+                                <span class="stat-label">👥 Students</span>
+                            </div>
+                        </div>
+
+                        <div class="course-footer">
+                            <div class="course-price">
+                                <span class="price-current">₹27,999</span>
+                                <span class="price-original">₹44,999</span>
+                            </div>
+                            <a href="signup.html" class="course-enroll-btn">Enroll Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Machine Learning Course -->
+                <div class="course-card" data-category="data">
+                    <div class="course-image">
+                        <img src="course-ml.png" alt="Machine Learning">
+                        <div class="course-badge">New</div>
+                    </div>
+                    <div class="course-content">
+                        <div class="course-meta">
+                            <span class="course-category">🤖 Data Science</span>
+                            <span class="course-level">Advanced</span>
+                        </div>
+                        <h3 class="course-title">Machine Learning & AI</h3>
+                        <p class="course-description">Deep dive into machine learning algorithms, neural networks, deep
+                            learning with TensorFlow/PyTorch, and real-world AI applications.</p>
+
+                        <div class="course-highlights">
+                            <div class="highlight-item">
+                                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                    <path
+                                        d="M10 2L12.5 7.5L18 8.5L14 12.5L15 18L10 15.5L5 18L6 12.5L2 8.5L7.5 7.5L10 2Z"
+                                        stroke="currentColor" stroke-width="1.5" fill="currentColor" />
+                                </svg>
+                                <span>25+ Projects</span>
+                            </div>
+                            <div class="highlight-item">
+                                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                    <circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="1.5" />
+                                    <path d="M10 6V10L13 13" stroke="currentColor" stroke-width="1.5"
+                                        stroke-linecap="round" />
+                                </svg>
+                                <span>7 Months</span>
+                            </div>
+                        </div>
+
+                        <div class="course-stats">
+                            <div class="stat">
+                                <span class="stat-value">5.0</span>
+                                <span class="stat-label">⭐ Rating</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-value">380+</span>
+                                <span class="stat-label">👥 Students</span>
+                            </div>
+                        </div>
+
+                        <div class="course-footer">
+                            <div class="course-price">
+                                <span class="price-current">₹34,999</span>
+                                <span class="price-original">₹54,999</span>
+                            </div>
+                            <a href="signup.html" class="course-enroll-btn">Enroll Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Can't Find What You're Looking For?</h2>
+                <p>Contact us for custom training programs tailored to your needs</p>
+                <a href="#" class="btn-primary">Contact Us</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <img src="logo.png" alt="Alterera Academy" class="footer-logo-img">
+                        <span class="footer-logo-text">Alterera Academy</span>
+                    </div>
+                    <p class="footer-description">Empowering the next generation of tech professionals with cutting-edge
+                        education and mentorship.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link">📘</a>
+                        <a href="#" class="social-link">🐦</a>
+                        <a href="#" class="social-link">💼</a>
+                        <a href="#" class="social-link">📷</a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Courses</h4>
+                    <ul class="footer-links">
+                        <li><a href="courses.html">Frontend Development</a></li>
+                        <li><a href="courses.html">Java Fullstack</a></li>
+                        <li><a href="courses.html">Data Analytics</a></li>
+                        <li><a href="courses.html">View All Courses</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html#why-alterera">About Us</a></li>
+                        <li><a href="index.html#testimonials">Success Stories</a></li>
+                        <li><a href="index.html#pricing">Pricing</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Support</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Cookie Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Alterera Academy. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Login Modal -->
+    <div class="modal" id="loginModal">
+        <div class="modal-overlay" onclick="closeLoginModal()"></div>
+        <div class="modal-container">
+            <button class="modal-close" onclick="closeLoginModal()">&times;</button>
+            <div class="modal-content">
+                <div class="auth-header">
+                    <div class="auth-logo">
+                        <img src="logo.png" alt="Alterera Academy" class="auth-logo-img">
+                        <span class="auth-logo-text">Alterera Academy</span>
+                    </div>
+                    <h2 class="auth-title">Welcome Back!</h2>
+                    <p class="auth-subtitle">Login to continue your learning journey</p>
+                </div>
+                <form class="auth-form" id="loginForm">
+                    <div class="form-group">
+                        <label class="form-label">Email Address</label>
+                        <input type="email" class="form-input" placeholder="you@example.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Password</label>
+                        <input type="password" class="form-input" placeholder="Enter your password" required>
+                    </div>
+                    <div class="form-options">
+                        <div class="checkbox-group">
+                            <input type="checkbox" id="rememberMe">
+                            <label for="rememberMe">Remember me</label>
+                        </div>
+                        <a href="#" class="forgot-password">Forgot Password?</a>
+                    </div>
+                    <button type="submit" class="btn-auth">Login</button>
+                </form>
+                <div class="divider"><span>or continue with</span></div>
+                <div class="social-login">
+                    <button class="social-btn">📘 Google</button>
+                    <button class="social-btn">💼 LinkedIn</button>
+                </div>
+                <div class="auth-footer">
+                    Don't have an account? <a href="#" class="auth-link" onclick="switchToSignup(event)">Sign Up</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Signup Modal -->
+    <div class="modal" id="signupModal">
+        <div class="modal-overlay" onclick="closeSignupModal()"></div>
+        <div class="modal-container">
+            <button class="modal-close" onclick="closeSignupModal()">&times;</button>
+            <div class="modal-content">
+                <div class="auth-header">
+                    <div class="auth-logo">
+                        <img src="logo.png" alt="Alterera Academy" class="auth-logo-img">
+                        <span class="auth-logo-text">Alterera Academy</span>
+                    </div>
+                    <h2 class="auth-title">Create Your Account</h2>
+                    <p class="auth-subtitle">Start your learning journey today</p>
+                </div>
+                <form class="auth-form" id="signupForm">
+                    <div class="form-group">
+                        <label class="form-label">Full Name</label>
+                        <input type="text" class="form-input" placeholder="John Doe" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Email Address</label>
+                        <input type="email" class="form-input" placeholder="you@example.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Phone Number</label>
+                        <input type="tel" class="form-input" placeholder="+91 1234567890" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Password</label>
+                        <input type="password" class="form-input" placeholder="Create a strong password" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Confirm Password</label>
+                        <input type="password" class="form-input" placeholder="Confirm your password" required>
+                    </div>
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="agreeTerms" required>
+                        <label for="agreeTerms">I agree to the Terms & Conditions</label>
+                    </div>
+                    <button type="submit" class="btn-auth">Sign Up</button>
+                </form>
+                <div class="divider"><span>or continue with</span></div>
+                <div class="social-login">
+                    <button class="social-btn">📘 Google</button>
+                    <button class="social-btn">💼 LinkedIn</button>
+                </div>
+                <div class="auth-footer">
+                    Already have an account? <a href="#" class="auth-link" onclick="switchToLogin(event)">Login</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="courses.js"></script>
+</body>
+
+</html>

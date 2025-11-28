@@ -1,0 +1,1061 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alterera Academy - Transform Your Tech Career</title>
+    <meta name="description"
+        content="Join Alterera Academy for interactive tech courses with lifetime updates, hands-on curriculum, and expert mentorship.">
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- AOS CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="logo.png" alt="Alterera Academy Logo" class="logo-img">
+                <span class="logo-text">Alterera Academy</span>
+            </a>
+            <div class="nav-links" id="navLinks">
+                <a href="index.html" class="nav-link active">Home</a>
+                <a href="courses.html" class="nav-link">Courses</a>
+                <a href="#features" class="nav-link">Features</a>
+                <a href="#testimonials" class="nav-link">Testimonials</a>
+                <a href="#pricing" class="nav-link">Pricing</a>
+                <button class="btn-nav-login" onclick="openLoginModal()">Login</button>
+                <button class="btn-nav-signup" onclick="openSignupModal()">Sign Up</button>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-bg"></div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">Transform Your Future with <span class="gradient-text">Alterera
+                            Academy</span></h1>
+                    <p class="hero-description">Master cutting-edge technologies through interactive sessions, hands-on
+                        curriculum, and lifetime support. Join over 1000+ students building their dream careers.</p>
+                    <div class="hero-cta">
+                        <a href="courses.html" class="btn-primary">
+                            <span>Explore Courses</span>
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                <path d="M4 10H16M16 10L10 4M16 10L10 16" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </a>
+                        <a href="#why-alterera" class="btn-secondary">Learn More</a>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <span class="stat-number">1000+</span>
+                            <span class="stat-label">Students</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">50+</span>
+                            <span class="stat-label">Courses</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">95%</span>
+                            <span class="stat-label">Placement Rate</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="hero-image.png" alt="Students learning at Alterera Academy" class="hero-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Alterera Academy -->
+    <section class="why-alterera py-5" id="why-alterera">
+        <div class="container">
+            <div class="section-header text-center mb-5" data-aos="fade-up">
+                <h2 class="section-title">Why <span class="gradient-text">Alterera Academy?</span></h2>
+                <p class="section-subtitle">Experience learning that transforms your career trajectory</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="feature-card h-100 p-4 border rounded-3 shadow-sm hover-effect">
+                        <div class="feature-icon mb-3">
+                            <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                                <path
+                                    d="M24 44C35.0457 44 44 35.0457 44 24C44 12.9543 35.0457 4 24 4C12.9543 4 4 12.9543 4 24C4 35.0457 12.9543 44 24 44Z"
+                                    stroke="#37C766" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M24 16V24L30 30" stroke="#37C766" stroke-width="3" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg>
+                        </div>
+                        <h3 class="feature-title h4 fw-bold">Interactive Sessions</h3>
+                        <p class="feature-description text-muted">Live classes with industry experts, real-time doubt
+                            clearing, and collaborative learning environment to ensure you never fall behind.</p>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="feature-card h-100 p-4 border rounded-3 shadow-sm hover-effect">
+                        <div class="feature-icon mb-3">
+                            <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                                <path
+                                    d="M14 18L24 8L34 18M14 18V38C14 39.1046 14.8954 40 16 40H32C33.1046 40 34 39.1046 34 38V18M14 18H8M34 18H40"
+                                    stroke="#37C766" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M20 40V28H28V40" stroke="#37C766" stroke-width="3" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg>
+                        </div>
+                        <h3 class="feature-title h4 fw-bold">Hands-On Curriculum</h3>
+                        <p class="feature-description text-muted">Build real-world projects, practice with live code
+                            editors, and gain practical experience that employers value.</p>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="feature-card h-100 p-4 border rounded-3 shadow-sm hover-effect">
+                        <div class="feature-icon mb-3">
+                            <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                                <path
+                                    d="M24 44C35.0457 44 44 35.0457 44 24C44 12.9543 35.0457 4 24 4C12.9543 4 4 12.9543 4 24C4 35.0457 12.9543 44 24 44Z"
+                                    stroke="#37C766" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M24 12V24" stroke="#37C766" stroke-width="3" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                                <path d="M24 32V32.02" stroke="#37C766" stroke-width="3" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg>
+                        </div>
+                        <h3 class="feature-title h4 fw-bold">Lifetime Updates</h3>
+                        <p class="feature-description text-muted">Access all course updates forever. Stay current with
+                            evolving technologies and industry trends at no extra cost.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Get Certified Section -->
+    <section class="certification-section py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h2 class="certification-title display-5 fw-bold mb-3">Get Certified with <span class="highlight-text"
+                        style="color: var(--primary-color);">Alterera Academy</span></h2>
+                <p class="certification-description lead text-muted mx-auto" style="max-width: 800px;">Stand out in the
+                    competitive tech industry with our industry-recognized certifications. Our comprehensive programs
+                    ensure you master the skills employers are looking for.</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="cert-card h-100 p-4 bg-white border rounded-3 shadow-sm text-center hover-effect">
+                        <div class="cert-icon mb-3">
+                            <svg width="48" height="48" viewBox="0 0 48 48" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M38 40H10C8.89543 40 8 39.1046 8 38V10C8 8.89543 8.89543 8 10 8H28L40 20V38C40 39.1046 39.1046 40 38 40Z"
+                                    stroke="#37C766" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M28 8V20H40" stroke="#37C766" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                                <path d="M16 24H32M16 30H32M16 36H24" stroke="#37C766" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </div>
+                        <h3 class="h4 fw-bold">Industry Recognition</h3>
+                        <p class="text-muted">Certificates valued by top tech companies worldwide</p>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="cert-card h-100 p-4 bg-white border rounded-3 shadow-sm text-center hover-effect">
+                        <div class="cert-icon mb-3">
+                            <svg width="48" height="48" viewBox="0 0 48 48" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M24 28C28.4183 28 32 24.4183 32 20C32 15.5817 28.4183 12 24 12C19.5817 12 16 15.5817 16 20C16 24.4183 19.5817 28 24 28Z"
+                                    stroke="#37C766" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M16 20H8L10 28H14" stroke="#37C766" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                                <path d="M32 20H40L38 28H34" stroke="#37C766" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                                <path d="M20 28V32H16V40H32V32H28V28" stroke="#37C766" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </div>
+                        <h3 class="h4 fw-bold">Skill Validation</h3>
+                        <p class="text-muted">Prove your expertise with hands-on project assessments</p>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="cert-card h-100 p-4 bg-white border rounded-3 shadow-sm text-center hover-effect">
+                        <div class="cert-icon mb-3">
+                            <svg width="48" height="48" viewBox="0 0 48 48" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M40 16H8C6.89543 16 6 16.8954 6 18V38C6 39.1046 6.89543 40 8 40H40C41.1046 40 42 39.1046 42 38V18C42 16.8954 41.1046 16 40 16Z"
+                                    stroke="#37C766" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M32 16V12C32 10.8954 31.1046 10 30 10H18C16.8954 10 16 10.8954 16 12V16"
+                                    stroke="#37C766" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M42 24H6" stroke="#37C766" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg>
+                        </div>
+                        <h3 class="h4 fw-bold">Career Boost</h3>
+                        <p class="text-muted">Increase job opportunities and earning potential</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Students Trust Section -->
+    <section class="students-section py-5">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <div class="students-number mb-3">
+                    <span class="count display-3 fw-bold" data-target="1000"
+                        style="color: var(--primary-color);">0</span>
+                    <span class="plus display-3 fw-bold" style="color: var(--primary-color);">+</span>
+                </div>
+                <h2 class="students-title h2 fw-bold mb-3">Students Trust Alterera Academy</h2>
+                <p class="students-description lead text-muted">Join thousands of successful graduates who have
+                    transformed their careers</p>
+            </div>
+
+            <div class="row g-4 justify-content-center text-center">
+                <div class="col-6 col-md-2" data-aos="fade-up" data-aos-delay="100">
+                    <div class="trust-item p-3">
+                        <div class="trust-icon mb-2">
+                            <svg width="40" height="40" viewBox="0 0 40 40" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M33.3333 8.33334H6.66667C5.74619 8.33334 5 9.07953 5 10V26.6667C5 27.5871 5.74619 28.3333 6.66667 28.3333H33.3333C34.2538 28.3333 35 27.5871 35 26.6667V10C35 9.07953 34.2538 8.33334 33.3333 8.33334Z"
+                                    stroke="#37C766" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M13.3333 35H26.6667" stroke="#37C766" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                                <path d="M20 28.3333V35" stroke="#37C766" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg>
+                        </div>
+                        <h4 class="h6 fw-bold">Interactive Sessions</h4>
+                    </div>
+                </div>
+                <div class="col-6 col-md-2" data-aos="fade-up" data-aos-delay="200">
+                    <div class="trust-item p-3">
+                        <div class="trust-icon mb-2">
+                            <svg width="40" height="40" viewBox="0 0 40 40" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path d="M30 15L15 30L5 20L10 15L15 20L25 10L30 15Z" stroke="#37C766" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M25 5L30 10L35 5M30 10V20" stroke="#37C766" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </div>
+                        <h4 class="h6 fw-bold">Hands-on Curriculum</h4>
+                    </div>
+                </div>
+                <div class="col-6 col-md-2" data-aos="fade-up" data-aos-delay="300">
+                    <div class="trust-item p-3">
+                        <div class="trust-icon mb-2">
+                            <svg width="40" height="40" viewBox="0 0 40 40" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M31.6667 33.3333H8.33333C7.41286 33.3333 6.66667 32.5871 6.66667 31.6667V8.33334C6.66667 7.41286 7.41286 6.66667 8.33333 6.66667H23.3333L33.3333 16.6667V31.6667C33.3333 32.5871 32.5871 33.3333 31.6667 33.3333Z"
+                                    stroke="#37C766" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M23.3333 6.66667V16.6667H33.3333" stroke="#37C766" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </div>
+                        <h4 class="h6 fw-bold">Get Certified</h4>
+                    </div>
+                </div>
+                <div class="col-6 col-md-2" data-aos="fade-up" data-aos-delay="400">
+                    <div class="trust-item p-3">
+                        <div class="trust-icon mb-2">
+                            <svg width="40" height="40" viewBox="0 0 40 40" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M28.3333 21.6667L23.3333 16.6667L18.3333 21.6667L13.3333 16.6667L8.33333 21.6667V30C8.33333 30.442 8.50893 30.866 8.82149 31.1785C9.13405 31.4911 9.55797 31.6667 10 31.6667H30C30.442 31.6667 30.8659 31.4911 31.1785 31.1785C31.4911 30.866 31.6667 30.442 31.6667 30V21.6667"
+                                    stroke="#37C766" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                                <path
+                                    d="M13.3333 16.6667V10C13.3333 9.55797 13.5089 9.13405 13.8215 8.82149C14.134 8.50893 14.558 8.33334 15 8.33334H25C25.442 8.33334 25.866 8.50893 26.1785 8.82149C26.4911 9.13405 26.6667 9.55797 26.6667 10V16.6667"
+                                    stroke="#37C766" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </div>
+                        <h4 class="h6 fw-bold">Mentorship & Support</h4>
+                    </div>
+                </div>
+                <div class="col-6 col-md-2" data-aos="fade-up" data-aos-delay="500">
+                    <div class="trust-item p-3">
+                        <div class="trust-icon mb-2">
+                            <svg width="40" height="40" viewBox="0 0 40 40" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M11.6667 25C9.08934 25 7 22.9107 7 20.3333C7 17.756 9.08934 15.6667 11.6667 15.6667C14.244 15.6667 16.3333 17.756 16.3333 20.3333C16.3333 22.9107 14.244 25 11.6667 25ZM11.6667 25C14.244 25 16.3333 22.9107 16.3333 20.3333M28.3333 15.6667C25.756 15.6667 23.6667 17.756 23.6667 20.3333C23.6667 22.9107 25.756 25 28.3333 25C30.9107 25 33 22.9107 33 20.3333C33 17.756 30.9107 15.6667 28.3333 15.6667ZM28.3333 15.6667C25.756 15.6667 23.6667 17.756 23.6667 20.3333M16.3333 20.3333C16.3333 20.3333 20 25 23.6667 20.3333"
+                                    stroke="#37C766" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </div>
+                        <h4 class="h6 fw-bold">Lifetime Access</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features-section" id="features">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">What Makes Us <span class="gradient-text">Different</span></h2>
+                <p class="section-subtitle">Comprehensive learning experience designed for your success</p>
+            </div>
+            <div class="features-showcase">
+                <div class="showcase-card">
+                    <div class="showcase-number">01</div>
+                    <h3>Project-Based Learning</h3>
+                    <p>Build a professional portfolio with real-world projects that demonstrate your skills to
+                        employers.</p>
+                </div>
+                <div class="showcase-card">
+                    <div class="showcase-number">02</div>
+                    <h3>Career Services</h3>
+                    <p>Resume building, mock interviews, and direct connections to hiring partners in the industry.</p>
+                </div>
+                <div class="showcase-card">
+                    <div class="showcase-number">03</div>
+                    <h3>Flexible Learning</h3>
+                    <p>Learn at your own pace with recorded sessions, downloadable resources, and lifetime access.</p>
+                </div>
+                <div class="showcase-card">
+                    <div class="showcase-number">04</div>
+                    <h3>Community Support</h3>
+                    <p>Join a vibrant community of learners, collaborate on projects, and network with peers.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section" id="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Student <span class="gradient-text">Success Stories</span></h2>
+                <p class="section-subtitle">Hear from our students who transformed their careers</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="#FFD700" style="display: inline-block;">
+                            <path d="M10 2L12.5 7.5L18 8.5L14 12.5L15 18L10 15.5L5 18L6 12.5L2 8.5L7.5 7.5L10 2Z"
+                                stroke="#FFD700" stroke-width="1" fill="#FFD700" />
+                        </svg>
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="#FFD700" style="display: inline-block;">
+                            <path d="M10 2L12.5 7.5L18 8.5L14 12.5L15 18L10 15.5L5 18L6 12.5L2 8.5L7.5 7.5L10 2Z"
+                                stroke="#FFD700" stroke-width="1" fill="#FFD700" />
+                        </svg>
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="#FFD700" style="display: inline-block;">
+                            <path d="M10 2L12.5 7.5L18 8.5L14 12.5L15 18L10 15.5L5 18L6 12.5L2 8.5L7.5 7.5L10 2Z"
+                                stroke="#FFD700" stroke-width="1" fill="#FFD700" />
+                        </svg>
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="#FFD700" style="display: inline-block;">
+                            <path d="M10 2L12.5 7.5L18 8.5L14 12.5L15 18L10 15.5L5 18L6 12.5L2 8.5L7.5 7.5L10 2Z"
+                                stroke="#FFD700" stroke-width="1" fill="#FFD700" />
+                        </svg>
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="#FFD700" style="display: inline-block;">
+                            <path d="M10 2L12.5 7.5L18 8.5L14 12.5L15 18L10 15.5L5 18L6 12.5L2 8.5L7.5 7.5L10 2Z"
+                                stroke="#FFD700" stroke-width="1" fill="#FFD700" />
+                        </svg>
+                    </div>
+                    <p class="testimonial-text">"Alterera Academy transformed my career! The hands-on projects and
+                        mentor support helped me land my dream job as a Frontend Developer."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <svg width="48" height="48" viewBox="0 0 48 48" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="24" cy="24" r="20" fill="#37C766" opacity="0.2" />
+                                <path
+                                    d="M24 24C27.3137 24 30 21.3137 30 18C30 14.6863 27.3137 12 24 12C20.6863 12 18 14.6863 18 18C18 21.3137 20.6863 24 24 24Z"
+                                    fill="#37C766" />
+                                <path d="M12 36C12 31.5817 15.5817 28 20 28H28C32.4183 28 36 31.5817 36 36"
+                                    stroke="#37C766" stroke-width="2" stroke-linecap="round" />
+                            </svg>
+                        </div>
+                        <div class="author-info">
+                            <h4>Rahul Sharma</h4>
+                            <p>Frontend Developer at Google</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="#FFD700" style="display: inline-block;">
+                            <path d="M10 2L12.5 7.5L18 8.5L14 12.5L15 18L10 15.5L5 18L6 12.5L2 8.5L7.5 7.5L10 2Z"
+                                stroke="#FFD700" stroke-width="1" fill="#FFD700" />
+                        </svg>
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="#FFD700" style="display: inline-block;">
+                            <path d="M10 2L12.5 7.5L18 8.5L14 12.5L15 18L10 15.5L5 18L6 12.5L2 8.5L7.5 7.5L10 2Z"
+                                stroke="#FFD700" stroke-width="1" fill="#FFD700" />
+                        </svg>
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="#FFD700" style="display: inline-block;">
+                            <path d="M10 2L12.5 7.5L18 8.5L14 12.5L15 18L10 15.5L5 18L6 12.5L2 8.5L7.5 7.5L10 2Z"
+                                stroke="#FFD700" stroke-width="1" fill="#FFD700" />
+                        </svg>
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="#FFD700" style="display: inline-block;">
+                            <path d="M10 2L12.5 7.5L18 8.5L14 12.5L15 18L10 15.5L5 18L6 12.5L2 8.5L7.5 7.5L10 2Z"
+                                stroke="#FFD700" stroke-width="1" fill="#FFD700" />
+                        </svg>
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="#FFD700" style="display: inline-block;">
+                            <path d="M10 2L12.5 7.5L18 8.5L14 12.5L15 18L10 15.5L5 18L6 12.5L2 8.5L7.5 7.5L10 2Z"
+                                stroke="#FFD700" stroke-width="1" fill="#FFD700" />
+                        </svg>
+                    </div>
+                    <p class="testimonial-text">"The Java Fullstack course was comprehensive and practical. I went from
+                        zero to building production-ready applications in just 6 months!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <svg width="48" height="48" viewBox="0 0 48 48" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="24" cy="24" r="20" fill="#37C766" opacity="0.2" />
+                                <path
+                                    d="M24 24C27.3137 24 30 21.3137 30 18C30 14.6863 27.3137 12 24 12C20.6863 12 18 14.6863 18 18C18 21.3137 20.6863 24 24 24Z"
+                                    fill="#37C766" />
+                                <path d="M12 36C12 31.5817 15.5817 28 20 28H28C32.4183 28 36 31.5817 36 36"
+                                    stroke="#37C766" stroke-width="2" stroke-linecap="round" />
+                            </svg>
+                        </div>
+                        <div class="author-info">
+                            <h4>Priya Patel</h4>
+                            <p>Full Stack Developer at Amazon</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="#FFD700" style="display: inline-block;">
+                            <path d="M10 2L12.5 7.5L18 8.5L14 12.5L15 18L10 15.5L5 18L6 12.5L2 8.5L7.5 7.5L10 2Z"
+                                stroke="#FFD700" stroke-width="1" fill="#FFD700" />
+                        </svg>
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="#FFD700" style="display: inline-block;">
+                            <path d="M10 2L12.5 7.5L18 8.5L14 12.5L15 18L10 15.5L5 18L6 12.5L2 8.5L7.5 7.5L10 2Z"
+                                stroke="#FFD700" stroke-width="1" fill="#FFD700" />
+                        </svg>
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="#FFD700" style="display: inline-block;">
+                            <path d="M10 2L12.5 7.5L18 8.5L14 12.5L15 18L10 15.5L5 18L6 12.5L2 8.5L7.5 7.5L10 2Z"
+                                stroke="#FFD700" stroke-width="1" fill="#FFD700" />
+                        </svg>
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="#FFD700" style="display: inline-block;">
+                            <path d="M10 2L12.5 7.5L18 8.5L14 12.5L15 18L10 15.5L5 18L6 12.5L2 8.5L7.5 7.5L10 2Z"
+                                stroke="#FFD700" stroke-width="1" fill="#FFD700" />
+                        </svg>
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="#FFD700" style="display: inline-block;">
+                            <path d="M10 2L12.5 7.5L18 8.5L14 12.5L15 18L10 15.5L5 18L6 12.5L2 8.5L7.5 7.5L10 2Z"
+                                stroke="#FFD700" stroke-width="1" fill="#FFD700" />
+                        </svg>
+                    </div>
+                    <p class="testimonial-text">"Best investment in my career! The Data Analytics course taught me
+                        everything from basics to advanced ML algorithms. Highly recommended!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <svg width="48" height="48" viewBox="0 0 48 48" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="24" cy="24" r="20" fill="#37C766" opacity="0.2" />
+                                <path
+                                    d="M24 24C27.3137 24 30 21.3137 30 18C30 14.6863 27.3137 12 24 12C20.6863 12 18 14.6863 18 18C18 21.3137 20.6863 24 24 24Z"
+                                    fill="#37C766" />
+                                <path d="M12 36C12 31.5817 15.5817 28 20 28H28C32.4183 28 36 31.5817 36 36"
+                                    stroke="#37C766" stroke-width="2" stroke-linecap="round" />
+                            </svg>
+                        </div>
+                        <div class="author-info">
+                            <h4>Arjun Kumar</h4>
+                            <p>Data Analyst at Microsoft</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing-section" id="pricing">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Choose Your <span class="gradient-text">Learning Path</span></h2>
+                <p class="section-subtitle">Flexible pricing plans designed for every learner</p>
+            </div>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Basic</h3>
+                        <p class="pricing-description">Perfect for beginners</p>
+                    </div>
+                    <div class="pricing-price">
+                        <span class="currency">₹</span>
+                        <span class="amount">9,999</span>
+                        <span class="period">/course</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>✓ Access to course materials</li>
+                        <li>✓ Recorded video lectures</li>
+                        <li>✓ Basic project templates</li>
+                        <li>✓ Community forum access</li>
+                        <li>✓ Certificate of completion</li>
+                    </ul>
+                    <a href="signup.html" class="pricing-btn">Get Started</a>
+                </div>
+
+                <div class="pricing-card popular">
+                    <div class="popular-badge">Most Popular</div>
+                    <div class="pricing-header">
+                        <h3>Pro</h3>
+                        <p class="pricing-description">For serious learners</p>
+                    </div>
+                    <div class="pricing-price">
+                        <span class="currency">₹</span>
+                        <span class="amount">24,999</span>
+                        <span class="period">/course</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>✓ Everything in Basic</li>
+                        <li>✓ Live interactive sessions</li>
+                        <li>✓ 1-on-1 mentor support</li>
+                        <li>✓ Advanced projects</li>
+                        <li>✓ Job placement assistance</li>
+                        <li>✓ Lifetime course updates</li>
+                    </ul>
+                    <a href="signup.html" class="pricing-btn">Get Started</a>
+                </div>
+
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Enterprise</h3>
+                        <p class="pricing-description">For teams & organizations</p>
+                    </div>
+                    <div class="pricing-price">
+                        <span class="currency">₹</span>
+                        <span class="amount">Custom</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>✓ Everything in Pro</li>
+                        <li>✓ Customized curriculum</li>
+                        <li>✓ Dedicated account manager</li>
+                        <li>✓ Team progress tracking</li>
+                        <li>✓ Priority support</li>
+                        <li>✓ Custom integrations</li>
+                    </ul>
+                    <a href="signup.html" class="pricing-btn">Contact Sales</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses Preview Section -->
+    <section class="courses-preview">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Popular <span class="gradient-text">Courses</span></h2>
+                <p class="section-subtitle">Explore our most sought-after programs</p>
+            </div>
+            <div class="courses-grid">
+                <div class="course-preview-card">
+                    <div class="course-tag">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none"
+                            style="display: inline-block; vertical-align: middle; margin-right: 4px;">
+                            <path
+                                d="M4 6C4 4.89543 4.89543 4 6 4H8L10 6H14C15.1046 6 16 6.89543 16 8V14C16 15.1046 15.1046 16 14 16H6C4.89543 16 4 15.1046 4 14V6Z"
+                                stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                        Design & Development
+                    </div>
+                    <h3>Frontend Development</h3>
+                    <p>Master HTML, CSS, JavaScript, React, and modern frontend tools</p>
+                    <a href="courses.html" class="course-link">Learn More →</a>
+                </div>
+                <div class="course-preview-card">
+                    <div class="course-tag">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none"
+                            style="display: inline-block; vertical-align: middle; margin-right: 4px;">
+                            <path d="M6 2V4M6 16V18M2 10H18M2 6H18M2 14H18" stroke="currentColor" stroke-width="1.5"
+                                stroke-linecap="round" />
+                        </svg>
+                        Full Stack
+                    </div>
+                    <h3>Java Fullstack</h3>
+                    <p>Complete Java development from basics to cloud deployment</p>
+                    <a href="courses.html" class="course-link">Learn More →</a>
+                </div>
+                <div class="course-preview-card">
+                    <div class="course-tag">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none"
+                            style="display: inline-block; vertical-align: middle; margin-right: 4px;">
+                            <path d="M3 3V17H17M7 13L10 10L13 13L17 7" stroke="currentColor" stroke-width="1.5"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                        Data Science
+                    </div>
+                    <h3>Data Analytics</h3>
+                    <p>Python, SQL, data visualization, and machine learning fundamentals</p>
+                    <a href="courses.html" class="course-link">Learn More →</a>
+                </div>
+            </div>
+            <div class="courses-cta">
+                <a href="courses.html" class="btn-primary">View All Courses</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Frequently Asked <span class="gradient-text">Questions</span></h2>
+                <p class="section-subtitle">Everything you need to know about Alterera Academy</p>
+            </div>
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>What is the duration of each course?</span>
+                        <svg class="faq-icon" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M19 9L12 16L5 9" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Course duration varies from 3 to 6 months depending on the program. All courses include
+                            lifetime access to materials and updates.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Do I need prior programming experience?</span>
+                        <svg class="faq-icon" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M19 9L12 16L5 9" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>No prior experience needed for beginner courses. We offer programs for all skill levels from
+                            absolute beginners to advanced professionals.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Is job placement guaranteed?</span>
+                        <svg class="faq-icon" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M19 9L12 16L5 9" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="author-avatar">
+                            <svg width="48" height="48" viewBox="0 0 48 48" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="24" cy="24" r="20" fill="#37C766" opacity="0.2" />
+                                <path
+                                    d="M24 24C27.3137 24 30 21.3137 30 18C30 14.6863 27.3137 12 24 12C20.6863 12 18 14.6863 18 18C18 21.3137 20.6863 24 24 24Z"
+                                    fill="#37C766" />
+                                <path d="M12 36C12 31.5817 15.5817 28 20 28H28C32.4183 28 36 31.5817 36 36"
+                                    stroke="#37C766" stroke-width="2" stroke-linecap="round" />
+                            </svg>
+                        </div>
+                        <div class="author-info">
+                            <h4>Arjun Kumar</h4>
+                            <p>Data Analyst at Microsoft</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing-section" id="pricing">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Choose Your <span class="gradient-text">Learning Path</span></h2>
+                <p class="section-subtitle">Flexible pricing plans designed for every learner</p>
+            </div>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Basic</h3>
+                        <p class="pricing-description">Perfect for beginners</p>
+                    </div>
+                    <div class="pricing-price">
+                        <span class="currency">₹</span>
+                        <span class="amount">9,999</span>
+                        <span class="period">/course</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>✓ Access to course materials</li>
+                        <li>✓ Recorded video lectures</li>
+                        <li>✓ Basic project templates</li>
+                        <li>✓ Community forum access</li>
+                        <li>✓ Certificate of completion</li>
+                    </ul>
+                    <a href="signup.html" class="pricing-btn">Get Started</a>
+                </div>
+
+                <div class="pricing-card popular">
+                    <div class="popular-badge">Most Popular</div>
+                    <div class="pricing-header">
+                        <h3>Pro</h3>
+                        <p class="pricing-description">For serious learners</p>
+                    </div>
+                    <div class="pricing-price">
+                        <span class="currency">₹</span>
+                        <span class="amount">24,999</span>
+                        <span class="period">/course</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>✓ Everything in Basic</li>
+                        <li>✓ Live interactive sessions</li>
+                        <li>✓ 1-on-1 mentor support</li>
+                        <li>✓ Advanced projects</li>
+                        <li>✓ Job placement assistance</li>
+                        <li>✓ Lifetime course updates</li>
+                    </ul>
+                    <a href="signup.html" class="pricing-btn">Get Started</a>
+                </div>
+
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Enterprise</h3>
+                        <p class="pricing-description">For teams & organizations</p>
+                    </div>
+                    <div class="pricing-price">
+                        <span class="currency">₹</span>
+                        <span class="amount">Custom</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>✓ Everything in Pro</li>
+                        <li>✓ Customized curriculum</li>
+                        <li>✓ Dedicated account manager</li>
+                        <li>✓ Team progress tracking</li>
+                        <li>✓ Priority support</li>
+                        <li>✓ Custom integrations</li>
+                    </ul>
+                    <a href="signup.html" class="pricing-btn">Contact Sales</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses Preview Section -->
+    <section class="courses-preview">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Popular <span class="gradient-text">Courses</span></h2>
+                <p class="section-subtitle">Explore our most sought-after programs</p>
+            </div>
+            <div class="courses-grid">
+                <div class="course-preview-card">
+                    <div class="course-tag">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none"
+                            style="display: inline-block; vertical-align: middle; margin-right: 4px;">
+                            <path
+                                d="M4 6C4 4.89543 4.89543 4 6 4H8L10 6H14C15.1046 6 16 6.89543 16 8V14C16 15.1046 15.1046 16 14 16H6C4.89543 16 4 15.1046 4 14V6Z"
+                                stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                        Design & Development
+                    </div>
+                    <h3>Frontend Development</h3>
+                    <p>Master HTML, CSS, JavaScript, React, and modern frontend tools</p>
+                    <a href="courses.html" class="course-link">Learn More →</a>
+                </div>
+                <div class="course-preview-card">
+                    <div class="course-tag">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none"
+                            style="display: inline-block; vertical-align: middle; margin-right: 4px;">
+                            <path d="M6 2V4M6 16V18M2 10H18M2 6H18M2 14H18" stroke="currentColor" stroke-width="1.5"
+                                stroke-linecap="round" />
+                        </svg>
+                        Full Stack
+                    </div>
+                    <h3>Java Fullstack</h3>
+                    <p>Complete Java development from basics to cloud deployment</p>
+                    <a href="courses.html" class="course-link">Learn More →</a>
+                </div>
+                <div class="course-preview-card">
+                    <div class="course-tag">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none"
+                            style="display: inline-block; vertical-align: middle; margin-right: 4px;">
+                            <path d="M3 3V17H17M7 13L10 10L13 13L17 7" stroke="currentColor" stroke-width="1.5"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                        Data Science
+                    </div>
+                    <h3>Data Analytics</h3>
+                    <p>Python, SQL, data visualization, and machine learning fundamentals</p>
+                    <a href="courses.html" class="course-link">Learn More →</a>
+                </div>
+            </div>
+            <div class="courses-cta">
+                <a href="courses.html" class="btn-primary">View All Courses</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Frequently Asked <span class="gradient-text">Questions</span></h2>
+                <p class="section-subtitle">Everything you need to know about Alterera Academy</p>
+            </div>
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>What is the duration of each course?</span>
+                        <svg class="faq-icon" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M19 9L12 16L5 9" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Course duration varies from 3 to 6 months depending on the program. All courses include
+                            lifetime access to materials and updates.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Do I need prior programming experience?</span>
+                        <svg class="faq-icon" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M19 9L12 16L5 9" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>No prior experience needed for beginner courses. We offer programs for all skill levels from
+                            absolute beginners to advanced professionals.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Is job placement guaranteed?</span>
+                        <svg class="faq-icon" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M19 9L12 16L5 9" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>While we can't guarantee placement, we provide comprehensive job assistance including resume
+                            building, interview prep, and connections to hiring partners.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Can I get a refund?</span>
+                        <svg class="faq-icon" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M19 9L12 16L5 9" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes, we offer a 14-day money-back guarantee. If you're not satisfied with the course, contact
+                            us within 14 days for a full refund.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <img src="logo.png" alt="Alterera Academy" class="footer-logo-img">
+                        <span class="footer-logo-text">Alterera Academy</span>
+                    </div>
+                    <p class="footer-description">Empowering the next generation of tech professionals with cutting-edge
+                        education and mentorship.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Facebook">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Twitter">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z" />
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="LinkedIn">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Instagram">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M12 0C8.74 0 8.333.015 7.053.072 5.775.132 4.905.333 4.14.63c-.789.306-1.459.717-2.126 1.384S.935 3.35.63 4.14C.333 4.905.131 5.775.072 7.053.012 8.333 0 8.74 0 12s.015 3.667.072 4.947c.06 1.277.261 2.148.558 2.913.306.788.717 1.459 1.384 2.126.667.666 1.336 1.079 2.126 1.384.766.296 1.636.499 2.913.558C8.333 23.988 8.74 24 12 24s3.667-.015 4.947-.072c1.277-.06 2.148-.262 2.913-.558.788-.306 1.459-.718 2.126-1.384.666-.667 1.079-1.335 1.384-2.126.296-.765.499-1.636.558-2.913.06-1.28.072-1.687.072-4.947s-.015-3.667-.072-4.947c-.06-1.277-.262-2.149-.558-2.913-.306-.789-.718-1.459-1.384-2.126C21.319 1.347 20.651.935 19.86.63c-.765-.297-1.636-.499-2.913-.558C15.667.012 15.26 0 12 0zm0 2.16c3.203 0 3.585.016 4.85.071 1.17.055 1.805.249 2.227.415.562.217.96.477 1.382.896.419.42.679.819.896 1.381.164.422.36 1.057.413 2.227.057 1.266.07 1.646.07 4.85s-.015 3.585-.074 4.85c-.061 1.17-.256 1.805-.421 2.227-.224.562-.479.96-.899 1.382-.419.419-.824.679-1.38.896-.42.164-1.065.36-2.235.413-1.274.057-1.649.07-4.859.07-3.211 0-3.586-.015-4.859-.074-1.171-.061-1.816-.256-2.236-.421-.569-.224-.96-.479-1.379-.899-.421-.419-.69-.824-.9-1.38-.165-.42-.359-1.065-.42-2.235-.045-1.26-.061-1.649-.061-4.844 0-3.196.016-3.586.061-4.861.061-1.17.255-1.814.42-2.234.21-.57.479-.96.9-1.381.419-.419.81-.689 1.379-.898.42-.166 1.051-.361 2.221-.421 1.275-.045 1.65-.06 4.859-.06l.045.03zm0 3.678c-3.405 0-6.162 2.76-6.162 6.162 0 3.405 2.76 6.162 6.162 6.162 3.405 0 6.162-2.76 6.162-6.162 0-3.405-2.76-6.162-6.162-6.162zM12 16c-2.21 0-4-1.79-4-4s1.79-4 4-4 4 1.79 4 4-1.79 4-4 4zm7.846-10.405c0 .795-.646 1.44-1.44 1.44-.795 0-1.44-.646-1.44-1.44 0-.794.646-1.439 1.44-1.439.793-.001 1.44.645 1.44 1.439z" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Courses</h4>
+                    <ul class="footer-links">
+                        <li><a href="courses.html">Frontend Development</a></li>
+                        <li><a href="courses.html">Java Fullstack</a></li>
+                        <li><a href="courses.html">Data Analytics</a></li>
+                        <li><a href="courses.html">View All Courses</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html#why-alterera">About Us</a></li>
+                        <li><a href="index.html#testimonials">Success Stories</a></li>
+                        <li><a href="index.html#pricing">Pricing</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Support</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Cookie Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Alterera Academy. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Login Modal -->
+    <div id="loginModal" class="modal">
+        <div class="modal-overlay" onclick="closeLoginModal()"></div>
+        <div class="modal-container">
+            <div class="modal-content">
+                <button class="modal-close" onclick="closeLoginModal()">&times;</button>
+                <h2 class="auth-title">Welcome Back</h2>
+                <p class="auth-subtitle">Login to continue your learning journey</p>
+                <form id="loginForm" class="auth-form">
+                    <div class="form-group">
+                        <label for="loginEmail">Email</label>
+                        <input type="email" id="loginEmail" class="form-input" placeholder="your@email.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="loginPassword">Password</label>
+                        <input type="password" id="loginPassword" class="form-input" placeholder="Enter your password"
+                            required>
+                    </div>
+                    <div class="form-options">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="rememberMe">
+                            <span>Remember me</span>
+                        </label>
+                        <a href="#" class="forgot-password">Forgot Password?</a>
+                    </div>
+                    <button type="submit" class="btn-auth">Login</button>
+                </form>
+                <div class="auth-divider">
+                    <span>or continue with</span>
+                </div>
+                <div class="social-login">
+                    <button class="social-btn">
+                        <span>Google</span>
+                    </button>
+                    <button class="social-btn">
+                        <span>LinkedIn</span>
+                    </button>
+                </div>
+                <p class="auth-switch">Don't have an account? <a href="#" onclick="switchToSignup(event)">Sign Up</a>
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Signup Modal -->
+    <div id="signupModal" class="modal">
+        <div class="modal-overlay" onclick="closeSignupModal()"></div>
+        <div class="modal-container">
+            <div class="modal-content">
+                <button class="modal-close" onclick="closeSignupModal()">&times;</button>
+                <h2 class="auth-title">Create Account</h2>
+                <p class="auth-subtitle">Join thousands of students transforming their careers</p>
+                <form id="signupForm" class="auth-form">
+                    <div class="form-group">
+                        <label for="signupName">Full Name</label>
+                        <input type="text" id="signupName" class="form-input" placeholder="John Doe" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="signupEmail">Email</label>
+                        <input type="email" id="signupEmail" class="form-input" placeholder="your@email.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="signupPhone">Phone Number</label>
+                        <input type="tel" id="signupPhone" class="form-input" placeholder="+91 12345 67890" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="signupPassword">Password</label>
+                        <input type="password" id="signupPassword" class="form-input"
+                            placeholder="Create a strong password" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="signupConfirmPassword">Confirm Password</label>
+                        <input type="password" id="signupConfirmPassword" class="form-input"
+                            placeholder="Confirm your password" required>
+                    </div>
+                    <label class="checkbox-label">
+                        <input type="checkbox" id="termsAgree" required>
+                        <span>I agree to the Terms & Conditions</span>
+                    </label>
+                    <button type="submit" class="btn-auth">Sign Up</button>
+                </form>
+                <div class="auth-divider">
+                    <span>or sign up with</span>
+                </div>
+                <div class="social-login">
+                    <button class="social-btn">
+                        <span>Google</span>
+                    </button>
+                    <button class="social-btn">
+                        <span>LinkedIn</span>
+                    </button>
+                </div>
+                <p class="auth-switch">Already have an account? <a href="#" onclick="switchToLogin(event)">Login</a></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- AOS JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
